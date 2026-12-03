@@ -2,30 +2,19 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: true # crops the image to make it circular
-  address: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
 
 news: false  # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-I am a PhD Candidate in Biomedical Engeering interested in Structural Bioinformatics, Deep Learning, Evolution, Protein-Protein Interactions and Parisitology. 
+I am currently a Postdoctoral Researcher at the [Barcelona Supercomputing Center](https://www.bsc.es/) in the Life Sciences Department with [Prof. Alfonso Valencia](https://www.bsc.es/valencia-alfonso) and the Evolutionary Systems Biophysics Group with [Dr. Gonzalo Parra](https://www.bsc.es/parra-rodrigo-gonzalo). I am fascinated by protein structure, machine learning, evolution, and how plant-microbe interactions adapt to changing climates.
 
-I am currrenly looking for industry or postdocs postions at the intersection of structural biology and deep learning.
+Previously, I was a Postdoctoral Scholar in [Andrej Sali's lab](https://salilab.org/) at the University of California, San Francisco in the Department of Bioengineering and Therapeutic Sciences, and an ML intern @ VantAI. I completed my PhD in [Phil Bourne's lab](http://bournelab.org/) at the University of Virginia. Prior to my PhD, I worked in the labs of Anna Panchenko, Debbie Marks, Mark Blaxter, Dietlind Gerloff and Paul Adams.
 
-Previosly I have worked with Anna Panchenko, Debbie Marks, Mark Blaxter, Dietlind Gerloff and Paul Adams.
-
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
-
-Put your address / P.O. box / other info right below your picture. You can also disable any these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](http://fortawesome.github.io/Font-Awesome/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Outside of the lab you can find me drumming (listen to [Orange Folder](https://orangefolder.bandcamp.com/)!)*, bikepacking, and exploring Barcelona. I previously ran DIY concerts at Unorthodox Artspace in San Francisco and Chinchilla Cafe in Charlottesville, VA. I am also a proud member of [BSC-CGT](https://bsc-cgt.cat/en/) (Confederación General del Trabajo), the union that defends workers' rights at the Barcelona Supercomputing Center.
